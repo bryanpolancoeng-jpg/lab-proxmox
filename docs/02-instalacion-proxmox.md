@@ -35,7 +35,7 @@ Este error ocurre porque Proxmox viene configurado por defecto con los repositor
 Proxmox rechaza la conexión (`401 Unauthorized`) y la actualización de paquetes falla.
 No indica un problema con la instalación ni con la red.
 
-La solución se documenta en [03 - Interfaz web y configuración inicial](../docs/03-interfaz%20web-y-config-inicial.md).
+La solución se documenta en [03 - Interfaz web y configuración inicial](../docs/03-interfaz-web-y-config-inicial.md).
 
 
 
